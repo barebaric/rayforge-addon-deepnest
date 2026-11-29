@@ -72,10 +72,7 @@ def _create_workpiece_with_geometry(
     )
 
     wp = WorkPiece(name=name, source_segment=segment)
-
-    layer = doc.active_layer
-    if layer:
-        layer.add_child(wp)
+    doc.add_child(wp)
 
     if matrix is not None:
         wp.matrix = matrix
@@ -651,7 +648,7 @@ class TestNestingPlacementWithTransformedStock:
         )
 
         wp1 = WorkPiece(name="wp1", source_segment=segment)
-        doc.active_layer.add_child(wp1)
+        doc.add_child(wp1)
 
         # Add a second workpiece to meet the minimum requirement of 2
         wp2 = _create_workpiece_with_geometry(doc, wp_geo, "wp2")
