@@ -1,0 +1,77 @@
+# Italian translations for Rayforge.
+# Copyright (C) 2026 The Rayforge Project
+# This file is distributed under the same license as the Rayforge package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rayforge\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-20 14:59+0200\n"
+"PO-Revision-Date: 2026-12-07 03:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: deepnest/worker.py
+msgid "Nesting Layout"
+msgstr "Disposizione annidata"
+
+#: deepnest/dialog.py
+msgid "Nesting Layout Settings"
+msgstr "Impostazioni disposizione annidata"
+
+#: deepnest/dialog.py
+msgid "Cancel"
+msgstr "Annulla"
+
+#: deepnest/dialog.py
+msgid "Start Nesting"
+msgstr "Avvia annidamento"
+
+#: deepnest/dialog.py
+msgid ""
+"Nesting can consume significant memory and take a long time depending on the "
+"number and complexity of shapes. It is recommended to start with a small "
+"number of shapes before scaling up."
+msgstr "L'annidamento può consumare molta memoria e richiedere molto tempo in"
+"base al numero e alla complessità delle forme. Si consiglia di iniziare con"
+"poche forme prima di aumentare."
+
+#: deepnest/dialog.py
+msgid "Spacing"
+msgstr "Spaziatura"
+
+#: deepnest/dialog.py
+msgid "Distance between nested shapes"
+msgstr "Distanza tra le forme annidate"
+
+#: deepnest/dialog.py
+msgid "Constrain Rotation"
+msgstr "Limita la rotazione"
+
+#: deepnest/dialog.py
+msgid "Keep parts in their original orientation"
+msgstr "Mantiene i pezzi nel loro orientamento originale"
+
+#: deepnest/dialog.py
+msgid "Allow Horizontal Flip"
+msgstr "Consenti inversione orizzontale"
+
+#: deepnest/dialog.py
+msgid "Mirror parts horizontally for better fit"
+msgstr "Rispecchia i pezzi orizzontalmente per adattarli meglio"
+
+#: deepnest/dialog.py
+msgid "Allow Vertical Flip"
+msgstr "Consenti inversione verticale"
+
+#: deepnest/dialog.py
+msgid "Mirror parts vertically for better fit"
+msgstr "Rispecchia i pezzi verticalmente per adattarli meglio"
+
+#: deepnest/frontend.py
+msgid "Auto Layout (Nesting)"
+msgstr "Disposizione automatica (annidamento)"
