@@ -18,6 +18,7 @@ from deepnest.nesting import NestingLayoutStrategy
 from raygeo.geo import Geometry, Matrix
 
 from rayforge.core.doc import Doc
+from rayforge.core.import_spec import ImportSpec
 from rayforge.core.source_asset import SourceAsset
 from rayforge.core.source_asset_segment import SourceAssetSegment
 from rayforge.core.stock import StockItem
@@ -68,7 +69,7 @@ def _create_workpiece_with_geometry(
         source_asset_uid=source.uid,
         pristine_geometry=pristine_geo,
         normalization_matrix=norm_matrix,
-        vectorization_spec=PassthroughSpec(),
+        import_spec=ImportSpec(vectorization=PassthroughSpec()),
     )
 
     wp = WorkPiece(name=name, source_segment=segment)
@@ -644,7 +645,7 @@ class TestNestingPlacementWithTransformedStock:
             source_asset_uid=source.uid,
             pristine_geometry=pristine_geo,
             normalization_matrix=norm_matrix,
-            vectorization_spec=PassthroughSpec(),
+            import_spec=ImportSpec(vectorization=PassthroughSpec()),
         )
 
         wp1 = WorkPiece(name="wp1", source_segment=segment)

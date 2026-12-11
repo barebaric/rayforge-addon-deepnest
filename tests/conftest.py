@@ -29,8 +29,8 @@ def register_deepnest():
     _addon_mgr to a sentinel, which prevents the property from
     creating a real AddonManager.
     """
-    from rayforge.addon_mgr.addon_manager import AddonManager
     from rayforge.context import get_context
+    from rayforge.core.addon_mgr.addon_manager import AddonManager
 
     context = get_context()
     context._addon_mgr = cast(AddonManager, object())

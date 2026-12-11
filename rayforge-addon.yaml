@@ -14,7 +14,7 @@ long_description: |
 screenshots:
   - media/screenshot.webp
 url: "https://github.com/barebaric/rayforge-addon-deepnest"
-api_version: 25
+api_version: 27
 author:
   name: "Samuel Abels"
   email: "noreply@rayforge.org"

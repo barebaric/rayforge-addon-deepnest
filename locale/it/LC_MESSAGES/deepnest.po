@@ -36,9 +36,10 @@ msgid ""
 "Nesting can consume significant memory and take a long time depending on the "
 "number and complexity of shapes. It is recommended to start with a small "
 "number of shapes before scaling up."
-msgstr "L'annidamento può consumare molta memoria e richiedere molto tempo in"
-"base al numero e alla complessità delle forme. Si consiglia di iniziare con"
-"poche forme prima di aumentare."
+msgstr ""
+"L'annidamento può consumare molta memoria e richiedere molto tempo in base "
+"al numero e alla complessità delle forme. Si consiglia di iniziare con poche "
+"forme prima di aumentare."
 
 #: deepnest/dialog.py
 msgid "Spacing"
